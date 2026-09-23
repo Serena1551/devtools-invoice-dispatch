@@ -1,0 +1,19 @@
+{
+  "name": "devtools-invoice-dispatch",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "check": "tsx src/invoice_dispatch.test.ts",
+    "run": "tsx src/send_developer_invoice.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.5",
+    "tsx": "^4.19.3",
+    "typescript": "^5.7.3"
+  }
+}
